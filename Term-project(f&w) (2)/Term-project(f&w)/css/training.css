@@ -1,0 +1,88 @@
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: peachpuff; /* Peach background color */
+    color: green; /* Green text color */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+    border-bottom: 2px solid green;
+}
+
+header img {
+    margin-right: 20px;
+}
+
+header h1 {
+    color: green;
+    margin: 0;
+    flex-grow: 1; /* Pushes navigation to the far right */
+}
+
+header nav {
+    display: flex;
+    gap: 15px; /* Adds spacing between navigation links */
+}
+
+header nav a {
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Collapse borders */
+    margin: 20px 0;
+    background-color: #fff;
+}
+
+table caption {
+    font-weight: bold;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: green;
+}
+
+th, td {
+    border: 1px solid green; /* Table border */
+    padding: 10px; /* Cell padding */
+    text-align: center;
+}
+
+th {
+    background-color: lightgreen;
+    color: green;
+    font-size: 1.1em;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2; /* Alternating row color */
+}
+
+tbody tr:hover {
+    background-color: #ffdab9; /* Highlight row on hover with a soft peach tone */
+    transition: background-color 0.3s; /* Smooth transition effect */
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #fff;
+    color: green;
+    border-top: 2px solid green;
+}
+

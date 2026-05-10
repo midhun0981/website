@@ -1,0 +1,95 @@
+/* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: peachpuff; /* Peach background */
+    color: green;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: white;
+    border-bottom: 2px solid green;
+}
+
+header img {
+    margin-right: 20px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: green;
+    margin: 0;
+}
+
+header nav {
+    display: flex;
+    gap: 30px; /* Increased spacing between links */
+}
+
+header nav a {
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 5px;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+    background-color: lightgreen; /* Optional hover effect */
+    border-radius: 5px;
+}
+
+/* Main Content */
+main {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Our Story Section */
+#our-story {
+    margin-top: 20px;
+}
+
+#our-story h2 {
+    font-size: 2rem;
+    color: green;
+    margin-bottom: 10px;
+}
+
+#our-story p {
+    font-size: 1.1rem;
+    color: darkgreen;
+    line-height: 1.6;
+}
+
+/* Responsive Image */
+.responsive-image {
+    width: 100%;
+    max-width: 800px; /* Ensures the image doesn't stretch too wide */
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid green;
+    margin-top: 20px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: gray;
+    margin-top: 5px;
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: white;
+    color: green;
+    border-top: 2px solid green;
+}

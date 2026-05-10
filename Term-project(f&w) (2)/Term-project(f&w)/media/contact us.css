@@ -1,0 +1,94 @@
+/* styles.css */
+body {
+    background-color: peachpuff;
+    font-family: Arial, sans-serif;
+    color: green;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header img {
+    display: block;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+h1, h2 {
+    color: green;
+}
+
+main {
+    padding: 20px;
+}
+
+.image-collage {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.collage-image {
+    width: 30%;
+    height: auto;
+    border: 5px solid green;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s;
+}
+
+.collage-image:hover {
+    transform: scale(1.05);
+}
+
+#contact-us {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+#contact-us h2 {
+    color: darkgreen;
+}
+
+#contact-us p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+#contact-us a {
+    color: green;
+    text-decoration: none;
+}
+
+#contact-us iframe {
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    padding: 10px;
+    background-color: #333;
+    color: white;
+}
